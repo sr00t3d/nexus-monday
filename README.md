@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="900" alt="NEXUS Monday.com cover" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/nexus-monday-cover.webp" />
+  <img width="900" alt="NEXUS Monday.com cover" src="https://github.com/user-attachments/assets/ac8859a6-a7ed-43f7-82b2-06945733ce26" />
 </div>
 
 [![NEXUS Platform](https://img.shields.io/badge/NEXUS-Platform-0052cc.svg)](https://github.com/sr00t3d/nexus)
@@ -24,35 +24,35 @@ NEXUS Monday.com connects NEXUS tasks to Monday.com boards through the GraphQL A
 <details>
 <summary>Boards and items</summary>
 
-<img width="900" alt="Monday.com boards and items" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/01.webp" />
+<img width="900" alt="Monday.com boards and items" src="https://github.com/user-attachments/assets/39e720dd-5408-43f9-8be0-2a74487f8209" />
 
 </details>
 
 <details>
 <summary>Bidirectional sync and links</summary>
 
-<img width="900" alt="Monday.com bidirectional sync" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/02.webp" />
+<img width="900" alt="Monday.com bidirectional sync" src="https://github.com/user-attachments/assets/70df271c-7647-4805-aafe-a3235ab9b86e" />
 
 </details>
 
 <details>
 <summary>Linked task in NEXUS</summary>
 
-<img width="900" alt="Monday.com linked NEXUS task" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/03.webp" />
+<img width="900" alt="Monday.com linked NEXUS task" src="https://github.com/user-attachments/assets/7d6aefa3-efc5-4939-9bea-c9622aa85f79" />
 
 </details>
 
 <details>
 <summary>Settings and status mapping</summary>
 
-<img width="900" alt="Monday.com settings" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/04.webp" />
+<img width="900" alt="Monday.com settings" src="https://github.com/user-attachments/assets/b1d35b54-191c-47f6-a1d0-e92eebb92c95" />
 
 </details>
 
 <details>
 <summary>Cover in the plugin panel</summary>
 
-<img width="900" alt="Monday.com plugin panel" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/05.webp" />
+<img width="900" alt="Monday.com plugin panel" src="https://github.com/user-attachments/assets/053e461a-a4ba-46f2-b09e-d20537bfd587" />
 
 </details>
 

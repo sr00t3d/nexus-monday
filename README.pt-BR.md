@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="900" alt="Capa do NEXUS Monday.com" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/nexus-monday-cover.webp" />
+  <img width="900" alt="Capa do NEXUS Monday.com" src="https://github.com/user-attachments/assets/ac8859a6-a7ed-43f7-82b2-06945733ce26" />
 </div>
 
 [![NEXUS Platform](https://img.shields.io/badge/NEXUS-Platform-0052cc.svg)](https://github.com/sr00t3d/nexus)
@@ -24,35 +24,35 @@ O NEXUS Monday.com conecta tarefas do NEXUS a quadros do Monday.com pela API Gra
 <details>
 <summary>Quadros e itens</summary>
 
-<img width="900" alt="Quadros e itens do Monday.com" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/01.webp" />
+<img width="900" alt="Quadros e itens do Monday.com" src="https://github.com/user-attachments/assets/39e720dd-5408-43f9-8be0-2a74487f8209" />
 
 </details>
 
 <details>
 <summary>Sincronização e vínculos</summary>
 
-<img width="900" alt="Sincronização bidirecional do Monday.com" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/02.webp" />
+<img width="900" alt="Sincronização bidirecional do Monday.com" src="https://github.com/user-attachments/assets/70df271c-7647-4805-aafe-a3235ab9b86e" />
 
 </details>
 
 <details>
 <summary>Tarefa vinculada no NEXUS</summary>
 
-<img width="900" alt="Tarefa do NEXUS vinculada ao Monday.com" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/03.webp" />
+<img width="900" alt="Tarefa do NEXUS vinculada ao Monday.com" src="https://github.com/user-attachments/assets/7d6aefa3-efc5-4939-9bea-c9622aa85f79" />
 
 </details>
 
 <details>
 <summary>Configurações e mapeamento de status</summary>
 
-<img width="900" alt="Configurações do Monday.com" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/04.webp" />
+<img width="900" alt="Configurações do Monday.com" src="https://github.com/user-attachments/assets/b1d35b54-191c-47f6-a1d0-e92eebb92c95" />
 
 </details>
 
 <details>
 <summary>Capa no painel do plugin</summary>
 
-<img width="900" alt="Painel do plugin Monday.com" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/05.webp" />
+<img width="900" alt="Painel do plugin Monday.com" src="https://github.com/user-attachments/assets/053e461a-a4ba-46f2-b09e-d20537bfd587" />
 
 </details>
 
