@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="900" alt="Portada de NEXUS Monday.com" src="https://perciocastelo.com.br/assets/img/projetos/nexus-monday/nexus-monday-cover.webp" />
+  <img width="900" alt="Portada de NEXUS Monday.com" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/nexus-monday-cover.webp" />
 </div>
 
 [![NEXUS Platform](https://img.shields.io/badge/NEXUS-Platform-0052cc.svg)](https://github.com/sr00t3d/nexus)
@@ -24,35 +24,35 @@ NEXUS Monday.com conecta tareas de NEXUS con tableros de Monday.com mediante la 
 <details>
 <summary>Tableros y elementos</summary>
 
-<img width="900" alt="Tableros y elementos de Monday.com" src="https://perciocastelo.com.br/assets/img/projetos/nexus-monday/01.webp" />
+<img width="900" alt="Tableros y elementos de Monday.com" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/01.webp" />
 
 </details>
 
 <details>
 <summary>Sincronización y vínculos</summary>
 
-<img width="900" alt="Sincronización bidireccional de Monday.com" src="https://perciocastelo.com.br/assets/img/projetos/nexus-monday/02.webp" />
+<img width="900" alt="Sincronización bidireccional de Monday.com" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/02.webp" />
 
 </details>
 
 <details>
 <summary>Tarea vinculada en NEXUS</summary>
 
-<img width="900" alt="Tarea de NEXUS vinculada a Monday.com" src="https://perciocastelo.com.br/assets/img/projetos/nexus-monday/03.webp" />
+<img width="900" alt="Tarea de NEXUS vinculada a Monday.com" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/03.webp" />
 
 </details>
 
 <details>
 <summary>Configuración y mapeo de estados</summary>
 
-<img width="900" alt="Configuración de Monday.com" src="https://perciocastelo.com.br/assets/img/projetos/nexus-monday/04.webp" />
+<img width="900" alt="Configuración de Monday.com" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/04.webp" />
 
 </details>
 
 <details>
 <summary>Portada en el panel del plugin</summary>
 
-<img width="900" alt="Panel del plugin Monday.com" src="https://perciocastelo.com.br/assets/img/projetos/nexus-monday/05.webp" />
+<img width="900" alt="Panel del plugin Monday.com" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/05.webp" />
 
 </details>
 

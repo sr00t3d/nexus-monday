@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="900" alt="NEXUS Monday.com cover" src="https://perciocastelo.com.br/assets/img/projetos/nexus-monday/nexus-monday-cover.webp" />
+  <img width="900" alt="NEXUS Monday.com cover" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/nexus-monday-cover.webp" />
 </div>
 
 [![NEXUS Platform](https://img.shields.io/badge/NEXUS-Platform-0052cc.svg)](https://github.com/sr00t3d/nexus)
@@ -24,35 +24,35 @@ NEXUS Monday.com connects NEXUS tasks to Monday.com boards through the GraphQL A
 <details>
 <summary>Boards and items</summary>
 
-<img width="900" alt="Monday.com boards and items" src="https://perciocastelo.com.br/assets/img/projetos/nexus-monday/01.webp" />
+<img width="900" alt="Monday.com boards and items" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/01.webp" />
 
 </details>
 
 <details>
 <summary>Bidirectional sync and links</summary>
 
-<img width="900" alt="Monday.com bidirectional sync" src="https://perciocastelo.com.br/assets/img/projetos/nexus-monday/02.webp" />
+<img width="900" alt="Monday.com bidirectional sync" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/02.webp" />
 
 </details>
 
 <details>
 <summary>Linked task in NEXUS</summary>
 
-<img width="900" alt="Monday.com linked NEXUS task" src="https://perciocastelo.com.br/assets/img/projetos/nexus-monday/03.webp" />
+<img width="900" alt="Monday.com linked NEXUS task" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/03.webp" />
 
 </details>
 
 <details>
 <summary>Settings and status mapping</summary>
 
-<img width="900" alt="Monday.com settings" src="https://perciocastelo.com.br/assets/img/projetos/nexus-monday/04.webp" />
+<img width="900" alt="Monday.com settings" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/04.webp" />
 
 </details>
 
 <details>
 <summary>Cover in the plugin panel</summary>
 
-<img width="900" alt="Monday.com plugin panel" src="https://perciocastelo.com.br/assets/img/projetos/nexus-monday/05.webp" />
+<img width="900" alt="Monday.com plugin panel" src="https://nexus-monday-com-documentation-images-capa-y3fdjy6ard.openbot.site/05.webp" />
 
 </details>
 
