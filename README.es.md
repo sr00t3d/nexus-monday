@@ -24,35 +24,35 @@ NEXUS Monday.com conecta tareas de NEXUS con tableros de Monday.com mediante la 
 <details>
 <summary>Tableros y elementos</summary>
 
-<img width="900" alt="Tableros y elementos de Monday.com" src="https://github.com/user-attachments/assets/39e720dd-5408-43f9-8be0-2a74487f8209" />
+<img width="900" alt="Tableros y elementos de Monday.com" src="https://github.com/user-attachments/assets/4a93b0af-e37b-4544-87bd-cc55cf642ce0" />
 
 </details>
 
 <details>
 <summary>Sincronización y vínculos</summary>
 
-<img width="900" alt="Sincronización bidireccional de Monday.com" src="https://github.com/user-attachments/assets/70df271c-7647-4805-aafe-a3235ab9b86e" />
+<img width="900" alt="Sincronización bidireccional de Monday.com" src="https://github.com/user-attachments/assets/3ff60655-e000-4e67-97d4-56ddd722e552" />
 
 </details>
 
 <details>
 <summary>Tarea vinculada en NEXUS</summary>
 
-<img width="900" alt="Tarea de NEXUS vinculada a Monday.com" src="https://github.com/user-attachments/assets/7d6aefa3-efc5-4939-9bea-c9622aa85f79" />
+<img width="900" alt="Tarea de NEXUS vinculada a Monday.com" src="https://github.com/user-attachments/assets/78605b0b-d724-4e8e-aeca-fde993b52bed" />
 
 </details>
 
 <details>
 <summary>Configuración y mapeo de estados</summary>
 
-<img width="900" alt="Configuración de Monday.com" src="https://github.com/user-attachments/assets/b1d35b54-191c-47f6-a1d0-e92eebb92c95" />
+<img width="900" alt="Configuración de Monday.com" src="https://github.com/user-attachments/assets/1d10739e-8db8-4f85-a506-976432254fb0" />
 
 </details>
 
 <details>
-<summary>Portada en el panel del plugin</summary>
+<summary>Análisis de IA</summary>
 
-<img width="900" alt="Panel del plugin Monday.com" src="https://github.com/user-attachments/assets/053e461a-a4ba-46f2-b09e-d20537bfd587" />
+<img width="900" alt="Análisis con IA de Monday.com" src="https://github.com/user-attachments/assets/85e1c5e5-3ceb-44ae-9103-2a1823a1b7fd" />
 
 </details>
 

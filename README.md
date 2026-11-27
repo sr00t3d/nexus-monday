@@ -24,35 +24,35 @@ NEXUS Monday.com connects NEXUS tasks to Monday.com boards through the GraphQL A
 <details>
 <summary>Boards and items</summary>
 
-<img width="900" alt="Monday.com boards and items" src="https://github.com/user-attachments/assets/39e720dd-5408-43f9-8be0-2a74487f8209" />
+<img width="900" alt="Monday.com boards and items" src="https://github.com/user-attachments/assets/4a93b0af-e37b-4544-87bd-cc55cf642ce0" />
 
 </details>
 
 <details>
 <summary>Bidirectional sync and links</summary>
 
-<img width="900" alt="Monday.com bidirectional sync" src="https://github.com/user-attachments/assets/70df271c-7647-4805-aafe-a3235ab9b86e" />
+<img width="900" alt="Monday.com bidirectional sync" src="https://github.com/user-attachments/assets/3ff60655-e000-4e67-97d4-56ddd722e552" />
 
 </details>
 
 <details>
 <summary>Linked task in NEXUS</summary>
 
-<img width="900" alt="Monday.com linked NEXUS task" src="https://github.com/user-attachments/assets/7d6aefa3-efc5-4939-9bea-c9622aa85f79" />
+<img width="900" alt="Monday.com linked NEXUS task" src="https://github.com/user-attachments/assets/78605b0b-d724-4e8e-aeca-fde993b52bed" />
 
 </details>
 
 <details>
 <summary>Settings and status mapping</summary>
 
-<img width="900" alt="Monday.com settings" src="https://github.com/user-attachments/assets/b1d35b54-191c-47f6-a1d0-e92eebb92c95" />
+<img width="900" alt="Monday.com settings" src="https://github.com/user-attachments/assets/1d10739e-8db8-4f85-a506-976432254fb0" />
 
 </details>
 
 <details>
-<summary>Cover in the plugin panel</summary>
+<summary>AI analysis</summary>
 
-<img width="900" alt="Monday.com plugin panel" src="https://github.com/user-attachments/assets/053e461a-a4ba-46f2-b09e-d20537bfd587" />
+<img width="900" alt="Monday.com AI analysis" src="https://github.com/user-attachments/assets/85e1c5e5-3ceb-44ae-9103-2a1823a1b7fd" />
 
 </details>
 
