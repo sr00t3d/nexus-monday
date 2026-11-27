@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "jobs": [
+    {
+      "id": "monday_sync",
+      "tick": true,
+      "require": ["backend.php"],
+      "functions": {
+        "check": "monday_cron_tick",
+        "run": "monday_cron_tick"
+      },
+      "run": {
+        "mode": "function",
+        "function": "monday_cron_tick",
+        "args": []
+      },
+      "enabled_by_default": true,
+      "lang": {
+        "pt_BR": {
+          "name": "Sincronização Monday.com",
+          "description": "Sincroniza periodicamente os vínculos entre NEXUS e Monday.com respeitando a cota diária (intervalo mínimo de 60 min)."
+        },
+        "en_US": {
+          "name": "Monday.com Sync",
+          "description": "Periodically syncs linked tasks between NEXUS and Monday.com respecting daily API quota (60 min throttle)."
+        },
+        "es_ES": {
+          "name": "Sincronización Monday.com",
+          "description": "Sincroniza periódicamente las tareas vinculadas entre NEXUS y Monday.com respetando la cuota diaria (mínimo 60 min)."
+        }
+      }
+    }
+  ]
+}

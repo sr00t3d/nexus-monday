@@ -1,0 +1,24 @@
+{
+  "commands": [
+    {
+      "command": "/monday-boards",
+      "action": "monday_list_boards",
+      "pass_task_id": false,
+      "lang": {
+        "pt_BR": { "label": "Monday: Listar Boards", "description": "Lista quadros do Monday.com conectados ao workspace." },
+        "en_US": { "label": "Monday: List Boards", "description": "Lists Monday.com boards connected to the workspace." },
+        "es_ES": { "label": "Monday: Listar Tableros", "description": "Lista los tableros de Monday.com conectados al workspace." }
+      }
+    },
+    {
+      "command": "/monday-sync",
+      "action": "monday_sync_all",
+      "pass_task_id": false,
+      "lang": {
+        "pt_BR": { "label": "Monday: Sincronizar Bidirecional", "description": "Executa sincronização incremental entre tarefas do NEXUS e itens do Monday.com." },
+        "en_US": { "label": "Monday: Bidirectional Sync", "description": "Runs incremental sync between NEXUS tasks and Monday.com items." },
+        "es_ES": { "label": "Monday: Sincronización Bidireccional", "description": "Ejecuta sincronización incremental entre tareas de NEXUS y elementos de Monday.com." }
+      }
+    }
+  ]
+}

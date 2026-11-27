@@ -1,0 +1,26 @@
+{
+  "name": "Monday.com",
+  "slug": "monday",
+  "version": "1.0.0",
+  "description": "Integração GraphQL bidirecional com Monday.com (Free, Standard, Pro e Enterprise), suporte a Token Pessoal e OAuth 2.0.",
+  "author": "Percio Andrade",
+  "author_url": "https://perciocastelo.com.br",
+  "website": "https://monday.com/",
+  "category": "Productivity",
+  "icon": "layers",
+  "is_core": false,
+  "lang": {
+    "pt_BR": {
+      "name": "Monday.com",
+      "description": "Integração GraphQL bidirecional com Monday.com (Free, Standard, Pro e Enterprise), suporte a Token Pessoal e OAuth 2.0."
+    },
+    "en_US": {
+      "name": "Monday.com",
+      "description": "Bidirectional GraphQL integration with Monday.com (Free, Standard, Pro, Enterprise), Personal Token and OAuth 2.0."
+    },
+    "es_ES": {
+      "name": "Monday.com",
+      "description": "Integración GraphQL bidireccional con Monday.com (Free, Standard, Pro y Enterprise), Token Personal y OAuth 2.0."
+    }
+  }
+}
