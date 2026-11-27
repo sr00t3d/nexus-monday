@@ -196,6 +196,10 @@ plugins/monday/
 
 ---
 
+## Demo video
+
+- [NEXUS Monday.com em ação](https://youtu.be/9fx7qYB-F3Q)
+
 ## References
 
 - Repository: https://github.com/sr00t3d/nexus-monday
