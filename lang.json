@@ -139,6 +139,8 @@
             "mcp_enable": "Ativar MCP Oficial",
             "mcp_disable": "Desativar MCP",
             "mcp_updated": "Configuração MCP atualizada!",
+            "mcp_enabled_msg": "MCP Oficial da Monday (https://mcp.monday.com/mcp) registrado no NEXUS!",
+            "mcp_disabled_msg": "MCP Oficial da Monday removido do registro externo.",
             "board_proj_title": "Mapeamento Board → Projeto",
             "add_mapping": "+ Adicionar",
             "board_proj_desc": "Sobrescreve o Projeto Padrão ao importar itens de um Board específico.",
@@ -197,7 +199,8 @@
             "unlink_failed": "Falha ao desvincular.",
             "ai_failed": "Falha ao executar análise de IA.",
             "popup_blocked": "Permita pop-ups para exportar o PDF.",
-            "link_params_required": "Item ID e Task ID são obrigatórios."
+            "link_params_required": "Item ID e Task ID são obrigatórios.",
+            "link_not_found": "Vínculo Monday não encontrado para esta tarefa."
         }
     },
     "en_US": {
@@ -340,6 +343,8 @@
             "mcp_enable": "Enable Official MCP",
             "mcp_disable": "Disable MCP",
             "mcp_updated": "MCP setting updated!",
+            "mcp_enabled_msg": "Official Monday MCP (https://mcp.monday.com/mcp) registered in NEXUS!",
+            "mcp_disabled_msg": "Official Monday MCP removed from external registry.",
             "board_proj_title": "Board → Project Mapping",
             "add_mapping": "+ Add",
             "board_proj_desc": "Overrides Default Project when importing items from a specific Board.",
@@ -398,7 +403,8 @@
             "unlink_failed": "Failed to unlink.",
             "ai_failed": "Failed to run AI analysis.",
             "popup_blocked": "Allow pop-ups to export PDF.",
-            "link_params_required": "Item ID and Task ID are required."
+            "link_params_required": "Item ID and Task ID are required.",
+            "link_not_found": "Monday link not found for this task."
         }
     },
     "es_ES": {
@@ -541,6 +547,8 @@
             "mcp_enable": "Activar MCP Oficial",
             "mcp_disable": "Desactivar MCP",
             "mcp_updated": "¡Configuración MCP actualizada!",
+            "mcp_enabled_msg": "¡MCP Oficial de Monday (https://mcp.monday.com/mcp) registrado en NEXUS!",
+            "mcp_disabled_msg": "MCP Oficial de Monday eliminado del registro externo.",
             "board_proj_title": "Mapeo Tablero → Proyecto",
             "add_mapping": "+ Agregar",
             "board_proj_desc": "Sobrescribe el Proyecto Predeterminado al importar elementos de un Tablero específico.",
@@ -599,7 +607,8 @@
             "unlink_failed": "Error al desvincular.",
             "ai_failed": "Error al ejecutar el análisis de IA.",
             "popup_blocked": "Permita las ventanas emergentes para exportar a PDF.",
-            "link_params_required": "Item ID y Task ID son obligatorios."
+            "link_params_required": "Item ID y Task ID son obligatorios.",
+            "link_not_found": "Vínculo de Monday no encontrado para esta tarea."
         }
     }
 }

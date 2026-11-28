@@ -21,7 +21,7 @@ function monday_ai_analyze(string $scope, array $payload, ?int $wsId = null): ar
         ? 'IMPORTANT: Generate the complete technical report in English.'
         : ($isEs ? 'IMPORTANTE: Genera el informe técnico completo en Español.' : 'IMPORTANTE: Gere o relatório técnico completo em Português.');
 
-    $hasConsent = function_exists('nx_ai_consent_check') ? nx_ai_consent_check('monday', $wsId) : true;
+    $hasConsent = function_exists('nx_ai_consent_check') && nx_ai_consent_check('monday', $wsId);
 
     $systemPrompt = <<<PROMPT
 You are a Senior Project Delivery & Operations Analyst in the NEXUS platform.
@@ -46,7 +46,10 @@ PROMPT;
 
         if (function_exists('nx_ai_query')) {
             try {
-                $res = nx_ai_query($safeContext, $systemPrompt . "\n" . $langInstruction);
+                $res = nx_ai_query($safeContext, $systemPrompt . "\n" . $langInstruction, [
+                    'plugin'       => 'monday',
+                    'workspace_id' => $wsId,
+                ]);
                 if (is_string($res) && trim($res) !== '') {
                     return [
                         'ok'               => true,
@@ -59,7 +62,9 @@ PROMPT;
                     ];
                 }
             } catch (\Throwable $e) {
-                error_log('[monday AI] nx_ai_query error: ' . $e->getMessage());
+                if (class_exists('NxLog')) {
+                    NxLog::error('monday AI nx_ai_query error', ['error' => $e->getMessage()]);
+                }
             }
         }
 
@@ -76,7 +81,9 @@ PROMPT;
                     ];
                 }
             } catch (\Throwable $e) {
-                error_log('[monday AI] run_local_opencode error: ' . $e->getMessage());
+                if (class_exists('NxLog')) {
+                    NxLog::error('monday AI run_local_opencode error', ['error' => $e->getMessage()]);
+                }
             }
         }
     }
